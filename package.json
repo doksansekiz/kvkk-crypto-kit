@@ -1,0 +1,47 @@
+{
+  "name": "@doksansekiz/kvkk-crypto-kit",
+  "version": "1.0.0",
+  "description": "KVKK-compliant zero-dependency TypeScript cryptography toolkit: AES-256-GCM field encryption, key rotation, HMAC-SHA256 blind indexing, and PII/IMEI/TCKN masking.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/test/*.test.js"
+  },
+  "keywords": [
+    "kvkk",
+    "cryptography",
+    "aes-256-gcm",
+    "security",
+    "typescript",
+    "nodejs",
+    "blind-index",
+    "pii-masking"
+  ],
+  "author": "DoksanSekiz Yazılım Hizmetleri <https://www.doksansekiz.net.tr>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doksansekiz/kvkk-crypto-kit.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
